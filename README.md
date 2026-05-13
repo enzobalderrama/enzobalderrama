@@ -1,8 +1,10 @@
 ## Hi there 👋
 
-My name is Enzo! This is my account where I have a few of my favorite repos. I'm a student in AP Computer Science A at the school '#FFFFFF' You don't get to know.
+My name is Enzo! This is my account where I have a few of my favorite repos. I'm a 16 year old student with some experience in coding, specifically Java and Python. I've recently finished my first year in the AP Computer Science A class, having gotten a 5 and nearly aced the AP Exam.
 
-So far, I've only finished the first semester. While I don't know what my future is when it comes to computer science, I do know that it's not over yet and that I'm gonna update this account in the future! I have some experience in Python and am currently learning Java. While I'm still at the basic level with the most advanced things I know being ArrayList and 2d arrays, I'm learning more and I think that this account will come to reflect that in the future.
+So far, I have been coding for two years with most of my knowledge coming from Java. While I don't know what my future is when it comes to computer science, I do know that it's not over yet and that I'm still going to do something on this profile. In my profile, you can find various projects that I've made for myself. Among these, some of the best ones are one collecting all the NBA players to give statistics on them, a thorough BinarySearchTree, some early coding projects, and a RadixSort. I've pinned all of these.
+
+Please feel free to explore my projects! All of them had a lot of work put in on them to get them where they are now! Thanks!
 <!--
 **enzobalderrama/enzobalderrama** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
